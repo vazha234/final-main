@@ -428,3 +428,87 @@ h1 a {
     width: 190px;
     height: 200px;
 }
+
+@media only screen and (max-width: 600px) {
+    h1{
+        width: 40px;
+        height: 48px;
+        background-repeat: no-repeat;
+    }
+    header, .pc.flex{
+        display: block;
+        padding: 30px;
+    }
+    nav a{
+    font-size: 16px;
+    }
+    .w, .footer{
+        width: 100%;
+    }
+    .guy p, .you p, .me p, .book p, .next p, .div p{
+        font-size: 16px;
+        padding: 30px;
+    }
+    .star{
+        top: 312px;
+        right: -12px;
+    }
+    .guy img, .you img,.me img, .dash .star, .book img, .div img{
+        width: 100px;
+    }
+    .guy.flex, .you.flex, .me.flex, .book.flex, .next.flex, .div.flex, .emil.flex{
+        align-items: flex-start;
+    }
+    .guy, .you,.me{
+       height: 260px;
+       margin-bottom: 0;
+       padding-right: 0;
+       background-size: cover;
+    }
+    .you{
+        height: 400px;
+    }
+    .me{
+        height: 150px;
+    }
+    .bolo{
+     width: 100%;
+    }
+    .dash{
+        font-size: 18px;
+        width: 100%;
+        padding: 30px;
+    }
+    .pc{
+        position: relative;
+    }
+    .div{
+        position: relative;
+    }
+    .stars{
+    width: 200px;
+     position: absolute;
+    top: -57px;
+    right: -16px;
+    }
+    .ster{
+        width: 170px;
+        position: absolute;
+       left: -44px; 
+    }
+    .final{
+       width: 200px;
+    }
+    .last{
+    margin-left: 100px;
+    }
+    .mari{
+       font-size: 16px;
+    }
+    .emil,.Phone,.ig{
+        width: 100%;
+        font-size: 20px;
+    }
+    .foot{width: 100%;}
+    
+}
